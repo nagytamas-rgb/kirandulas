@@ -1,0 +1,2 @@
+# kirandulas
+osztálykirándulás terve
